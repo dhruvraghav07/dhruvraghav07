@@ -8,6 +8,7 @@ Passionate about Embedded Systems, IoT, Robotics, Wireless Communication, and Ar
 
 * Embedded C/C++
 * Kicad
+* Pcb designing 
 * Arduino
 * ESP32
 * IoT
