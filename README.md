@@ -7,6 +7,7 @@ Passionate about Embedded Systems, IoT, Robotics, Wireless Communication, and Ar
 ## Technical Skills
 
 * Embedded C/C++
+* Kicad
 * Arduino
 * ESP32
 * IoT
